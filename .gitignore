@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.workbuddy/
+
+# 环境与密钥：真实密钥一律不入库
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 测试与产物
+.pytest_cache/
+*.log
+dist/
+build/
+node_modules/
+
+# 系统 / IDE
+.DS_Store
+.idea/
+.vscode/

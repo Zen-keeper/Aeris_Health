@@ -1,0 +1,6 @@
+# 仓库级依赖说明
+# 本文件不安装任何包：A/、B/、C/ 仅使用 Python 标准库，其测试无需安装依赖。
+# app/ 后端需要第三方包，依赖清单在 app/requirements.txt，
+# 安装步骤见根 README 第 4 节（需在 .venv 虚拟环境中执行）。
+# 新增依赖时，在对应模块目录的 requirements.txt 中声明，
+# 并在根 README「依赖清单」中同步登记。
